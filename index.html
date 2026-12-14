@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Profile Card</title>
+</head>
+<body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dynamic Profile Card</title>
+<style>
+
+    * {
+        box-sizing: border-box;
+    }
+    
+    body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #0f172a, #1e293b, #0f766e);
+        color: #f8fafc;
+        padding: 20px;
+    }
+    
+#profileCard {
+  width: 340px;
+  padding: 28px 24px;
+  border: 2px solid #38bdf8;
+  border-radius: 16px;
+  background-color: #111827;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+  text-align: center;
+  transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#profileImage {
+    width: 104px;
+    height: 104px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #22d3ee;
+    box-shadow: 0 6px 18px rgba(34, 211, 238, 0.35);
+    margin-bottom: 14px;
+}
+
+#profileName {
+  margin: 0 0 6px;
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+#profileRole {
+    margin: 0 0 12px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #38bdf8;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+#profileBio {
+    margin: 0 0 20px;
+    font-size: 0.92rem;
+    line-height: 1.5;
+    color: #cbd5e1;
+}
+
+button {
+    width: 100%;
+    padding: 10px 14px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    cursor: pointer;
+    color: #ffffff;
+    transition: transform 0.15s ease, filter 0.2s ease;
+}
+
+button:hover {
+    filter: brightness(1.1);
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+#updateNameBtn {
+    background: linear-gradient(90deg, #2563eb, #06b6d4);
+}
+
+#updateRoleBtn {
+    background: linear-gradient(90deg, #0284c7, #3b82f6);
+}
+
+#toggleStatusBtn {
+    background: linear-gradient(90deg, #d97706, #f59e0b);
+    color: #0f172a;
+}
+
+#changeImageBtn {
+    background: linear-gradient(90deg, #475569, #334155);
+    border: 1px solid #64748b;
+}
+
+
+.active-status {
+    background-color: #064e3b !important;
+    border-color: #34d399 !important;
+    box-shadow: 0 0 0 4px rgba(52, 211, 153, 0.25), 0 18px 40px rgba(16, 185, 129, 0.3);
+}
+
+.active-status #profileImage {
+    border-color: #34d399;
+    box-shadow: 0 6px 18px rgba(52, 211, 153, 0.45);
+}
+</style>
+
+   
+
+</head>
+<body>
+    <div id="profileCard">
+        <img id="profileImage" src="john doe.jpg" alt="Profile Picture">
+        <h2 id="profileName">John Doe</h2>
+        <p id="profileRole">Software Developer</p>
+        <p id="profileBio">Passionate about coding and learning new technologies</p>
+
+        <button id="updateNameBtn">Update Name</button>
+        <button id="updateRoleBtn">Update Role</button>
+        <button id="toggleStatusBtn">Toggle Active Status</button>
+        <button id="changeImageBtn">Change Image</button>
+    </div>
+</body>
+</html>
+
+        
+        
+   
